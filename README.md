@@ -5,7 +5,7 @@ NHL Player Contract Valuation: Predicting Average Annual Value (AAV)
 
 **Executive Summary**
 
-NHL front offices and player agents operate under a strict hard salary cap where overpaying depth players by even $500K–$1M restricts roster flexibility, while undervaluing emerging talent risks losing key contributors in free agency or arbitration.
+NHL front offices and player agents operate under a strict hard salary cap where overpaying depth players restricts roster flexibility, while undervaluing emerging talent risks losing key contributors in free agency or arbitration.
 
 This project develops an interpretable machine learning valuation framework to predict a player's Average Annual Value (AAV) using historical on-ice performance, player age, positional context, and deployment metrics. Across 306 consolidated player contracts, a tuned Histogram-Based Gradient Boosting Regressor (HistGradientBoostingRegressor) reduces mean absolute prediction error to $0.856M—outperforming a naïve mean baseline by 56% (and beating an OLS linear benchmark at $1.06M)—while generating empirical prediction intervals to quantify valuation uncertainty across contract tiers.
 
