@@ -67,17 +67,20 @@ _**Modeling & Evaluation:**_ scikit-learn (HistGradientBoostingRegressor, Linear
 
 _**Visualization:**_ matplotlib, seaborn
 
-**Quick Links**
+**File Information**
 
 **Repository Notebook:** JillianCasey_notebook.ipynb
+https://colab.research.google.com/drive/1gVHDBaAa72W8Sxdlo_n0CeozOe0BnHsh?usp=sharing
 
 _**Executive Memo:**_ JillianCasey_Memo.docx
 
-_**Visualizations Folder:**_ visualizations/
+_**Visualizations Folder:**_ visualizations
+
+_**Additional Excel:**_ nhl_contract_info.csv
 
 **How to Run**
 
-Click the Open open JillianCasey_notebook.ipynb.
+Open the Google Collab link: https://colab.research.google.com/drive/1gVHDBaAa72W8Sxdlo_n0CeozOe0BnHsh?usp=sharing
 
 Upload the raw dataset files (nhl_contract_info.csv).
 
