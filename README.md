@@ -67,30 +67,18 @@ _**Modeling & Evaluation:**_ scikit-learn (HistGradientBoostingRegressor, Linear
 
 _**Visualization:**_ matplotlib, seaborn
 
-**Repository Structure**
-
-├── README.md                                                 # Project overview, methodology, results, and setup guide
-├── nhl_aav_valuation.ipynb                                   # End-to-end Google Colab / Jupyter notebook
-├── NHL_Player_Contract_Valuation_Executive_Memo.docx         # Executive memo for front-office stakeholders
-└── visualizations/                                           # Exported charts and diagnostic plots
-    ├── correlation_heatmap.png                               # Feature correlation matrix
-    ├── model_comparison_mae.png                              # Baseline vs. OLS vs. HistGradientBoosting MAE
-    ├── slice_error_analysis.png                              # MAE breakdown by player archetype / contract tier
-    └── prediction_intervals_examples.png                     # Player-level AAV predictions & uncertainty intervals
-
-
 **Quick Links**
 
-**Repository Notebook:** nhl_aav_valuation.ipynb
+**Repository Notebook:** JillianCasey_notebook.ipynb
 
-_**Executive Memo:**_ NHL_Player_Contract_Valuation_Executive_Memo.docx
+_**Executive Memo:**_ JillianCasey_Memo.docx
 
 _**Visualizations Folder:**_ visualizations/
 
 **How to Run**
 
-Click the Open open nhl_aav_valuation.ipynb.
+Click the Open open JillianCasey_notebook.ipynb.
 
-Upload the raw dataset files when prompted.
+Upload the raw dataset files (nhl_contract_info.csv).
 
 Select Runtime → Run all to reproduce data consolidation, exploratory statistics, model training, slice error diagnostics, and visualizations.
